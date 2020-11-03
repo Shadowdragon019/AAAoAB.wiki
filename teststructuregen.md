@@ -18,3 +18,4 @@ All arguments that can go in (Variant)
 Small
 Normal
 
+[Back to the main wiki page](https://github.com/Shadowdragon019/AAAoAB/wiki)
